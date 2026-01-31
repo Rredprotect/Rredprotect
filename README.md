@@ -1,16 +1,28 @@
-## Hi there 👋
+# Привет, меня зовут Максим! 👋
 
-<!--
-**Rredprotect/Rredprotect** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👩‍💻 Обо мне
+Я начинающий Backend-разработчик, пишу на языке Python в основном делаю API и Телеграмм ботов, также умею работать с БД 
 
-Here are some ideas to get you started:
+### 🛠 Мой основной стек:
+![Python](https://img.shields.io)
+![Aiogram](https://img.shields.io)
+![FastAPI](https://img.shields.io)
+![Django](https://img.shields.io)
+![Flask](https://img.shields.io)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🗄 Работа с данными:
+![PostgreSQL](https://img.shields.io)
+![SQLAlchemy](https://img.shields.io)
+
+---
+
+### 🚀 Что я умею:
+- **Telegram Bots**: Разработка ботов любой сложности на `aiogram`.
+- **Web API**: Создание быстрых и масштабируемых сервисов на `FastAPI`, `Django` и `Flask`.
+- **Databases**: Проектирование архитектуры БД и работа через ORM `SQLAlchemy`.
+
+---
+
+### 📫 Как со мной связаться:
+Telegram : @Maxon1265
+Почта : finnly737@gmail.com
